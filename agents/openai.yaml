@@ -1,0 +1,13 @@
+interface:
+  display_name: pm-review
+  short_description: 复盘长期业务与产品项目，深挖阶段演进、策略取舍和结果归因，准备高阶产品面试
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  default_prompt: 用 $pm-review 复盘我的业务或项目，先根据材料确定范围，再逐轮深挖关键判断、取舍与证据，并整理成面试材料。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
